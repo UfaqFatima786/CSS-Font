@@ -1,0 +1,55 @@
+* {
+    background: hsla(140, 91%, 55%, 0.915);
+
+
+}
+
+h1 {
+    font-family: Castellar;
+    text-align: center;
+    font-size: 100px;
+    color: rgba(88, 13, 238, 0.861);
+    text-shadow: 2px 2px 4px #000000;
+    margin-top: 50px;
+    border: 30px groove rgb(241, 6, 6);
+    border-radius: 50px;
+    box-sizing: 10px;
+    box-shadow: 15px 15px 30px rgba(146, 59, 59, 0.3);
+    padding: 30px;
+    margin: 40px;
+    
+
+}
+.block1{
+    border: 10px solid navy;
+    margin:2px;
+    padding:5px;
+    font-style: italic;
+    font-family: Al_Qalam Rehan;
+    color: rgb(226, 92, 43);
+    background-color: rgb(253, 220, 72);
+    display: inline-block;
+    border-radius: 20px;
+    font-size: 30px;
+
+}
+.block2{
+    border: 10px dotted green;
+    margin: 2px;
+    padding: 5px;
+    font-style: normal;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(112, 120, 23);
+    background-color: rgb(94, 244, 229);
+    font-size: 28px;
+}
+.block3{
+    border:10px dashed rgb(245, 225, 7);
+    margin: 2px;
+    padding: 5px;
+    font-style: initial;
+    font-family: Chicago;
+    color: deeppink;
+    background-color: rgb(250, 127, 127);
+    font-size: 27px;
+}
